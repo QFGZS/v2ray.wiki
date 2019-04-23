@@ -184,15 +184,3 @@ V2Ray： https://www.v2ray.com/
 使用一键脚本并不会害了你，并且会让你节省大量的时间，工具从来都是为了更快的解决问题。
 
 
-
-返回主页
-
- Pages 5
-
-Find a Page…
-Home
-V2RayN使用教程
-V2Ray一键安装脚本
-V2Ray搭建详细图文教程
-使用Cloudflare中转V2Ray流量
-Clone this wiki locally
